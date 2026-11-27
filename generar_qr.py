@@ -39,5 +39,5 @@ qr.alpha_composite(box,((n-s)//2,(n-s)//2))
 # tarjeta blanca con bordes redondeados, como la foto
 m=60; card=Image.new("RGBA",(n+2*m,n+2*m),(0,0,0,0))
 ImageDraw.Draw(card).rounded_rectangle((0,0,n+2*m-1,n+2*m-1),radius=90,fill=W)
-card.alpha_composite(qr,(m,m)); card.save("QR descarga app.png")
+card.alpha_composite(qr,(m,m)); card.save("QR_RedMas_App.png")
 print(card.size)

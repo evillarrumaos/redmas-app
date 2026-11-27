@@ -25,7 +25,7 @@ Alternativa sin subir archivos: configurar en el sitio una redirección del link
 El QR **contiene el link**, así que si cambia el link hay que generar el QR de nuevo **antes de imprimir**.
 1. En `generar_qr.py` cambiar la línea `URL="https://evillarrumaos.github.io/redmas-app/"` por el link institucional.
 2. Ejecutar: `python generar_qr.py` (requiere `pip install qrcode pillow`; usa la fuente de Windows Arial Rounded MT Bold).
-3. Sale `QR descarga app.png` (1470×1470 px, corrección de errores alta, logo verde con letras blancas al centro) y `logo.png`.
+3. Sale `QR_RedMas_App.png` (1470×1470 px, corrección de errores alta, logo verde con letras blancas al centro) y `logo.png`.
 
 Recomendación: usar un link corto y estable (ej. `redmercosur.com/app`) que nunca cambie;
 si después cambian las tiendas, se edita la página y el QR impreso sigue sirviendo.
